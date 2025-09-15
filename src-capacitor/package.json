@@ -1,0 +1,13 @@
+{
+  "name": "nidoapp",
+  "version": "0.0.1",
+  "description": "App de listas de compras y facturas para parejas",
+  "author": "Federico Moretto <fedemoretto94@gmail.com>",
+  "private": true,
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/app": "^7.0.0",
+    "@capacitor/cli": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  }
+}
